@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Legal RAG Chatbot</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>⚖️ Legal RAG Chatbot</h1>
+      <button id="ingestBtn">Build/Refresh Index</button>
+      <span id="ingestStatus"></span>
+    </header>
+
+    <main>
+      <div class="chat">
+        <div id="messages"></div>
+        <div class="composer">
+          <input id="query" placeholder="Ask a legal question based on your uploaded documents..." />
+          <button id="sendBtn">Send</button>
+        </div>
+      </div>
+      <aside>
+        <h3>How it works</h3>
+        <ol>
+          <li>Put your legal docs in <code>data/</code></li>
+          <li>Click <b>Build/Refresh Index</b></li>
+          <li>Ask a question</li>
+        </ol>
+        <p><b>Note:</b> If your query isn't covered by the documents, you'll see: <code>No relevant information found.</code></p>
+      </aside>
+    </main>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>

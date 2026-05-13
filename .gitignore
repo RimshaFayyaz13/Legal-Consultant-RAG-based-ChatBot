@@ -1,0 +1,34 @@
+# Virtual environments
+botenv/
+backend/botenv/
+**/botenv/
+venv/
+.venv/
+env/
+ENV/
+
+# Virtual environment internals
+**/Lib/site-packages/
+**/pyvenv.cfg
+
+# Local data / private documents
+data/
+uploads/
+documents/
+legal_docs/
+
+# Office temp files
+~$*
+*.tmp
+
+# Vector stores
+vectorstore/
+vector_store/
+faiss_index/
+chroma_db/
+embeddings/
+indexes/
+
+# Secrets
+.env
+*.env

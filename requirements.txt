@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+pydantic==2.*
+python-dotenv
+faiss-cpu
+sentence-transformers
+pypdf
+openai
+tiktoken
